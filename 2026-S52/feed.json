@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "title": "Semaine 52 : agents sous influence, agents à l’attaque",
+  "date": "2026-12-22",
+  "intro": "Cette semaine, des textes piégés et des passerelles IA fragilisent les agents, tandis que des attaquants utilisent les leurs contre AWS et IIS. Au programme aussi : un ver sur les serveurs Windows et une faille Kubernetes à surveiller dans l’audit.",
+  "articles": [
+    {
+      "file": "01-okta-mcp-journaux.md",
+      "title": "Okta MCP : quand vos journaux donnent des ordres à l’agent",
+      "source": "OpenCVE (fiche CVE fournie par Okta)",
+      "url": "https://app.opencve.io/cve/CVE-2026-135413",
+      "published": "2026-12-15",
+      "why": "Un assistant de SOC lit par nature des données contrôlées par l’attaquant. Ce cas montre pourquoi lecture des journaux et droits d’écriture ne doivent pas cohabiter."
+    },
+    {
+      "file": "02-litellm-passerelle.md",
+      "title": "LiteLLM : une simple clé virtuelle ouvre toute la passerelle IA",
+      "source": "GitHub, avis de BerriAI",
+      "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+      "published": "2026-12-18",
+      "why": "Une passerelle IA concentre les clés de plusieurs fournisseurs. Sans CVE attribuée, cette faille critique peut échapper à votre suivi habituel."
+    },
+    {
+      "file": "03-skills-dependances-mortes.md",
+      "title": "Skills d’agents : le danger des dépendances disparues",
+      "source": "Bloom Security",
+      "url": "https://bloom.security/blog/skill-rotsquatting",
+      "published": "2026-12-15",
+      "why": "Une skill relue et légitime peut devenir dangereuse sans être modifiée. Les échecs d’installation deviennent un signal à collecter."
+    },
+    {
+      "file": "04-artex-aws-detection.md",
+      "title": "Repérer un agent offensif ARTEX dans AWS",
+      "source": "AWS Security Blog",
+      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "published": "2026-12-18",
+      "why": "L’article relie des comportements observés en réponse à incident à des alertes GuardDuty et à des recherches CloudTrail directement testables."
+    },
+    {
+      "file": "05-nemesiis-cert-fr.md",
+      "title": "NemesIIS : un ver exploite la faille .NET, le CERT-FR complète son alerte",
+      "source": "CERT-FR",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020",
+      "published": "2026-12-09",
+      "why": "L’exploitation est désormais automatisée par un ver. Un serveur corrigé peut rester accessible à l’attaquant si ses clés machine ont été volées."
+    },
+    {
+      "file": "06-jpcert-nemesiis-agent.md",
+      "title": "NemesIIS au Japon : dans les fichiers d’un agent attaquant",
+      "source": "JPCERT/CC",
+      "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+      "published": "2026-12-22",
+      "why": "Ce cas réel donne une chronologie et des noms de fichiers à rechercher. Il rappelle qu’une intrusion complète peut tenir dans une demi-journée."
+    },
+    {
+      "file": "07-kubernetes-vmware-gc.md",
+      "title": "Kubernetes et VMware : le jeton du ramasse-miettes exposé",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/vmware-kubernetes-flaw/",
+      "published": "2026-12-18",
+      "why": "Un compte limité peut viser le contrôle du cluster. Le journal d’audit permet de repérer l’attaque, à condition d’être assez détaillé."
+    },
+    {
+      "file": "08-chronologie-agents-offensifs.md",
+      "title": "Article de fond : ce que l’on sait vraiment des agents offensifs",
+      "source": "arXiv, Xavier Bellekens (Lupovis)",
+      "url": "https://arxiv.org/pdf/2612.11607",
+      "why": "Cette synthèse aide à lire avec recul les chiffres des éditeurs et propose des signaux de rythme utiles à la détection."
+    }
+  ]
+}

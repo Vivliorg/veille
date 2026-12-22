@@ -1,1 +1,9 @@
 https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+https://app.opencve.io/cve/CVE-2026-135413
+https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv
+https://bloom.security/blog/skill-rotsquatting
+https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/
+https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020
+https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html
+https://cybersecuritynews.com/vmware-kubernetes-flaw/
+https://arxiv.org/pdf/2612.11607

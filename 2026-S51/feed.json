@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "title": "Numéro d’accueil",
+  "date": "2026-12-20",
+  "intro": "Ce numéro sert à vérifier la chaîne complète, du dépôt à la liseuse. La veille commence au numéro suivant.",
+  "articles": [
+    {
+      "file": "01-mode-emploi.md",
+      "title": "Comment orienter votre veille"
+    },
+    {
+      "file": "02-injection-de-prompt.md",
+      "title": "L’injection de prompt, vue du SOC",
+      "source": "OWASP, LLM01",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "why": "Un agent compromis agit avec des identifiants légitimes. Dans vos journaux, l’attaque ressemble à une utilisation normale : c’est la suite des actions qui la trahit."
+    }
+  ]
+}

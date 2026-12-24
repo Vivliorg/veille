@@ -7,3 +7,9 @@ https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020
 https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html
 https://cybersecuritynews.com/vmware-kubernetes-flaw/
 https://arxiv.org/pdf/2612.11607
+https://docs.n8n.io/hosting/scaling/queue-mode/
+https://arxiv.org/html/2610.10608v1
+https://openai.com/index/unrolling-the-codex-agent-loop/
+https://code.claude.com/docs/en/sandbox-environments
+https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/

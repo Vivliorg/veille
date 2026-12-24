@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "title": "Spécial Noël : n8n, SOC agentique, harnais et agents en local",
+  "date": "2026-12-24",
+  "intro": "Numéro spécial construit à partir des quatre sujets proposés dans les issues du dépôt, complété par deux alertes des derniers jours.",
+  "articles": [
+    {"file": "01-n8n-automatisation.md", "title": "Dossier : automatiser en entreprise, et n8n vu de l'intérieur", "source": "Documentation n8n", "url": "https://docs.n8n.io/hosting/scaling/queue-mode/", "why": "Ces plateformes concentrent identifiants et exécution de code. Le droit de modifier un flux vaut un droit d'exécuter."},
+    {"file": "02-soc-agentique.md", "title": "SOC agentique : ce qui existe et sur quoi cela repose", "source": "arXiv et éditeurs", "url": "https://arxiv.org/html/2610.10608v1", "published": "2026-10-07", "why": "Aide à comparer les offres et à distinguer annonces, préversions et résultats mesurés."},
+    {"file": "03-harnais-agent.md", "title": "Harnais d'agent : comment ça marche et quand en écrire un", "source": "OpenAI", "url": "https://openai.com/index/unrolling-the-codex-agent-loop/", "published": "2026-01-23", "why": "Le harnais est le point où l'on contrôle et journalise les actions d'un agent."},
+    {"file": "04-agents-de-code-local.md", "title": "Agents de code sur ses serveurs : comparatif et PoC", "source": "Documentation Claude Code", "url": "https://code.claude.com/docs/en/sandbox-environments", "why": "Le choix de l'isolement détermine ce qu'un agent détourné peut atteindre."},
+    {"file": "05-servicenow-zero-day.md", "title": "ServiceNow AI Platform : faille critique déjà exploitée", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/", "published": "2026-12-23", "why": "Exécution de code sans authentification, exploitée avant le correctif."},
+    {"file": "06-papercut-attaques-ia.md", "title": "PaperCut : couper l'accès Internet avant le correctif du 28", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/", "published": "2026-12-24", "why": "Exploitation en cours sans correctif disponible, pendant les fêtes."}
+  ]
+}

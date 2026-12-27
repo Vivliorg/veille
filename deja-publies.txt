@@ -13,3 +13,10 @@ https://openai.com/index/unrolling-the-codex-agent-loop/
 https://code.claude.com/docs/en/sandbox-environments
 https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
 https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection
+https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022
+https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
+https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/
+https://access.redhat.com/security/cve/cve-2026-124275
